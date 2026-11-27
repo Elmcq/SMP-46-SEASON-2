@@ -9,7 +9,7 @@ export type ApplicationScheduleConfig = {
 };
 
 export const applicationConfig: ApplicationScheduleConfig = {
-  opensAt: "2026-12-01T00:00:00+07:00",
+  opensAt: "2026-12-07T15:00:00+07:00",
   closesAt: "2026-12-21T23:59:59+07:00",
   completeAt: null as string | null,
   statusOverride: null as ApplicationStatus | null,

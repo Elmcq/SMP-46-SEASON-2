@@ -71,14 +71,14 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "A Minecraft community exclusively for SMPN 46 Surabaya students. Build together on Java & Bedrock. Currently in preparation, registration info coming soon.",
+          "A Minecraft community exclusively for SMPN 46 Surabaya students. Registration opens December 7, 2026 at 3:00 PM WIB after the odd semester assessments, and closes December 21 at 11:59 PM WIB.",
       },
       { name: "author", content: "Project SMP 46" },
       { property: "og:title", content: "PROJECT SMP 46 – Build Together in Minecraft" },
       {
         property: "og:description",
         content:
-          "Minecraft community for SMPN 46 Surabaya students. Preparation phase, registration announced soon.",
+          "Registration opens December 7, 2026 at 3:00 PM WIB after the odd semester assessments and closes December 21 at 11:59 PM WIB.",
       },
       {
         property: "og:image",
@@ -98,7 +98,7 @@ export const Route = createRootRoute({
       {
         name: "twitter:description",
         content:
-          "Minecraft community for SMPN 46 Surabaya students. Preparation phase, registration announced soon.",
+          "Registration opens December 7, 2026 at 3:00 PM WIB after the odd semester assessments and closes December 21 at 11:59 PM WIB.",
       },
       { name: "theme-color", content: "#0f172a" },
     ],

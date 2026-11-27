@@ -3,8 +3,9 @@ import type { ApplicationStatus } from "@/config/applications";
 import { useApplicationStatus } from "@/components/sections/hooks";
 
 const statusMessages: Record<ApplicationStatus, string> = {
-  "not-open": "Applications open soon. Stay connected for updates.",
-  open: "Applications are open. Apply now and join the community.",
+  "not-open":
+    "Pendaftaran dibuka 7 Desember 2026 pukul 15.00 WIB setelah SAS Ganjil SMPN 46 selesai, dan ditutup 21 Desember 2026 pukul 23.59 WIB.",
+  open: "Pendaftaran sedang dibuka hingga 21 Desember 2026 pukul 23.59 WIB. Daftar sekarang.",
   closed: "Applications are closed. Stay connected for updates.",
   complete: "Stay connected for updates.",
 };

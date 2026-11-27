@@ -19,7 +19,7 @@ const websiteSchema = JSON.stringify({
   alternateName: "SMP 46 Minecraft",
   url: "https://smpn46projectminecraft.biz.id/",
   description:
-    "A Minecraft community exclusively for SMPN 46 Surabaya students. Build together on Java & Bedrock. Currently in preparation, registration info coming soon.",
+    "A Minecraft community exclusively for SMPN 46 Surabaya students. Registration opens December 7, 2026 at 3:00 PM WIB after the odd semester assessments, and closes December 21 at 11:59 PM WIB.",
   inLanguage: ["en", "id"],
 });
 

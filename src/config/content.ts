@@ -1,5 +1,4 @@
 import { Building2, Leaf, Shield, Trophy } from "lucide-react";
-import { applicationConfig } from "@/config/applications";
 import azzamImg from "@/assets/chibi-azzam.gif";
 import yogaImg from "@/assets/chibi.yoga.gif";
 
@@ -161,12 +160,6 @@ export const warningGroups = [
   },
 ];
 
-const applicationOpeningMonth = new Intl.DateTimeFormat("id-ID", {
-  month: "long",
-  year: "numeric",
-  timeZone: "Asia/Jakarta",
-}).format(new Date(applicationConfig.opensAt));
-
 export const faqs = [
   {
     q: "Harus main setiap hari?",
@@ -182,7 +175,7 @@ export const faqs = [
   },
   {
     q: "Apakah akan ada proyek baru?",
-    a: `Ya! Pendaftaran dibuka ${applicationOpeningMonth}, dilanjutkan fase test server sebelum rilis penuh. Jadwal dapat berubah.`,
+    a: "Ya! Pendaftaran berlangsung pada 7–21 Desember 2026. Pembukaan ditunda dari jadwal awal untuk menyesuaikan Sumatif Akhir Semester (SAS) Ganjil SMPN 46 Surabaya. Pendaftaran dibuka 7 Desember pukul 15.00 WIB dan ditutup 21 Desember pukul 23.59 WIB, dilanjutkan fase test server sebelum rilis penuh.",
   },
   {
     q: "Siapa yang boleh mendaftar?",

@@ -21,7 +21,9 @@ export function ApplicationSchedule({ initialNow }: { initialNow: number }) {
   const isOpen = status === "open";
   const target = isOpen ? applicationConfig.closesAt : applicationConfig.opensAt;
   const remaining = getRemainingTime(target, now);
-  const label = "Jadwal dapat berubah";
+  const label = isOpen
+    ? "Pendaftaran ditutup 21 Desember 2026 pukul 23.59 WIB"
+    : "Pendaftaran dibuka 7 Desember 2026 pukul 15.00 WIB setelah SAS Ganjil SMPN 46 selesai";
 
   return (
     <div
