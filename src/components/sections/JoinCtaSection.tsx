@@ -28,7 +28,7 @@ export function JoinCtaSection({ initialNow }: { initialNow: number }) {
             href={communityLinks.discord}
             target="_blank"
             rel="noopener noreferrer"
-            className="font-pixel text-xs bg-accent text-accent-foreground px-8 py-5 pixel-border hover:translate-y-1 transition-transform inline-block enchant-glint"
+            className="font-pixel text-xs bg-primary text-primary-foreground px-8 py-5 pixel-border transition-[transform,background-color,color] duration-200 hover:translate-y-1 hover:bg-accent hover:text-accent-foreground inline-block enchant-glint"
           >
             JOIN DISCORD
           </a>

@@ -100,7 +100,7 @@ export const Route = createRootRoute({
         content:
           "Registration opens December 7, 2026 at 3:00 PM WIB after the odd semester assessments and closes December 21 at 11:59 PM WIB.",
       },
-      { name: "theme-color", content: "#0f172a" },
+      { name: "theme-color", content: "#0a1a4a" },
     ],
     links: [
       {

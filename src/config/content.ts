@@ -1,5 +1,6 @@
 import { Building2, Leaf, Shield, Trophy } from "lucide-react";
 import azzamImg from "@/assets/chibi-azzam.gif";
+import kianoImg from "@/assets/chibi-kiano.gif";
 import yogaImg from "@/assets/chibi.yoga.gif";
 
 type StaffMemberBase = {
@@ -17,29 +18,29 @@ export const staffMembers: StaffMember[] = [
     name: "Sharon",
     role: "Koor Dokum",
     desc: "Mengurus dokumentasi, media, dan mengabadikan momen perjalanan Season 2.",
-    textGlow: "text-pink-400 drop-shadow-[0_0_8px_rgba(236,72,153,0.8)]",
+    textGlow: "text-primary drop-shadow-[0_0_8px_rgba(42,143,216,0.8)]",
     placeholder: true,
   },
   {
     name: "Kiano",
     role: "Koor Build",
     desc: "Kepala arsitek yang merancang dan membangun infrastruktur server SMP.",
-    textGlow: "text-amber-400 drop-shadow-[0_0_8px_rgba(245,158,11,0.8)]",
-    placeholder: true,
+    image: kianoImg,
+    textGlow: "text-accent drop-shadow-[0_0_8px_rgba(42,143,216,0.8)]",
   },
   {
     name: "Azzam",
     role: "Server Guard & Scripter",
     desc: "Menjaga keamanan server Minecraft dan mengembangkan script backend bot.js.",
     image: azzamImg,
-    textGlow: "text-blue-400 drop-shadow-[0_0_8px_rgba(59,130,246,0.8)]",
+    textGlow: "text-primary drop-shadow-[0_0_8px_rgba(42,143,216,0.8)]",
   },
   {
     name: "Yoga",
     role: "Events & Pengumuman",
     desc: "Mengatur event mingguan seru, pengumuman server, dan aktivitas pemain.",
     image: yogaImg,
-    textGlow: "text-green-400 drop-shadow-[0_0_8px_rgba(34,197,94,0.8)]",
+    textGlow: "text-accent drop-shadow-[0_0_8px_rgba(42,143,216,0.8)]",
   },
 ];
 

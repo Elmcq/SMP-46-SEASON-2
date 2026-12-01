@@ -20,7 +20,7 @@ export function FaqSection() {
         <Accordion
           type="single"
           collapsible
-          className="overflow-hidden rounded-lg border border-primary/25 bg-background/70 shadow-[0_0_28px_rgba(59,130,246,0.08)]"
+          className="overflow-hidden rounded-lg border border-accent/25 bg-card/60 shadow-[0_0_28px_rgba(42,143,216,0.12)]"
         >
           {faqs.map((faq, index) => {
             const id = `faq-${index + 1}`;
@@ -28,9 +28,9 @@ export function FaqSection() {
               <AccordionItem
                 key={faq.q}
                 value={id}
-                className="border-b border-primary/15 px-4 last:border-b-0 sm:px-6"
+                className="border-b border-accent/15 px-4 last:border-b-0 sm:px-6"
               >
-                <AccordionTrigger className="font-mc text-left text-lg text-foreground hover:text-primary hover:no-underline focus-visible:ring-2 focus-visible:ring-primary/60 sm:text-xl">
+                <AccordionTrigger className="font-mc text-left text-lg text-foreground hover:text-accent hover:no-underline focus-visible:ring-2 focus-visible:ring-accent/60 sm:text-xl">
                   {faq.q}
                 </AccordionTrigger>
                 <AccordionContent className="max-w-[70ch] pb-5 font-mc text-base leading-relaxed text-muted-foreground sm:text-lg">

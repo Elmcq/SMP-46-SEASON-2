@@ -50,7 +50,7 @@ export function MusicToggle() {
       onClick={toggleMusic}
       aria-pressed={isMusicPlaying}
       aria-label={isMusicPlaying ? "Pause background music" : "Play background music"}
-      className="fixed right-5 bottom-[calc(env(safe-area-inset-bottom)+20px)] z-50 flex h-10 min-h-10 w-10 min-w-10 items-center justify-center bg-background/90 p-0 border border-primary/40 text-foreground pixel-border backdrop-blur-md hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background transition-colors sm:right-6 sm:bottom-6 sm:h-auto sm:min-h-11 sm:w-auto sm:min-w-0 sm:justify-start sm:gap-3 sm:px-4"
+      className="fixed right-5 bottom-[calc(env(safe-area-inset-bottom)+20px)] z-50 flex h-10 min-h-10 w-10 min-w-10 items-center justify-center bg-background/90 p-0 border border-accent/40 text-foreground pixel-border backdrop-blur-md hover:border-primary hover:bg-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-background transition-[background-color,border-color] sm:right-6 sm:bottom-6 sm:h-auto sm:min-h-11 sm:w-auto sm:min-w-0 sm:justify-start sm:gap-3 sm:px-4"
     >
       {isMusicPlaying ? (
         <Volume2 className="w-5 h-5 text-primary" />

@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { GithubIcon } from "@/components/github-icon";
 import { communityLinks } from "@/config/server";
-import logoImg from "@/assets/smp46-logo.png";
+import logoImg from "@/assets/smp46-logo.webp";
 import type { ComponentProps } from "react";
 
 const githubUrl = "https://github.com/Elmcq";
@@ -58,7 +58,7 @@ export function Footer() {
                 asChild
                 size="icon"
                 variant="ghost"
-                className="text-muted-foreground hover:text-[#7289da]"
+                className="text-muted-foreground hover:text-accent"
               >
                 <a
                   href={communityLinks.discord}
@@ -77,7 +77,7 @@ export function Footer() {
               {navLinks.map((link) => (
                 <li key={link.label}>
                   <a
-                    className="inline-flex min-h-9 items-center transition-colors hover:text-primary"
+                    className="inline-flex min-h-9 items-center transition-colors hover:text-accent"
                     href={link.href}
                     {...(link.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   >

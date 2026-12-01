@@ -44,13 +44,13 @@ export function Navbar() {
         isVisible ? "translate-y-0 opacity-100" : "-translate-y-[150%] opacity-0"
       }`}
     >
-      <div className="h-16 flex items-center justify-center px-5 sm:px-8 bg-background/80 backdrop-blur-xl border border-border/50 shadow-[0_8px_30px_rgb(0,0,0,0.4)] rounded-full alliance-card-glow">
+      <div className="h-16 flex items-center justify-center px-5 sm:px-8 bg-background border border-border/50 shadow-[0_8px_30px_rgba(10,26,74,0.55)] rounded-full alliance-card-glow">
         <div className="flex items-center justify-center gap-4 sm:gap-8">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="min-h-10 flex items-center font-mc text-[18px] sm:text-2xl hover:text-primary transition-colors drop-shadow-md"
+              className="min-h-10 flex items-center font-mc text-[18px] text-foreground sm:text-2xl hover:text-accent focus-visible:text-accent transition-colors drop-shadow-md"
             >
               {link.label}
             </a>

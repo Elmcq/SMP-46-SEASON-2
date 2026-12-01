@@ -20,7 +20,7 @@ export function TeamSection() {
           {staffMembers.map((staff) => (
             <article key={staff.name} className="group flex flex-col items-center text-center">
               <div className="mb-7 transition-transform duration-300 group-hover:-translate-y-2">
-                <div className="transition-[filter] duration-300 group-hover:drop-shadow-[0_0_24px_rgba(74,222,128,0.35)]">
+                <div className="transition-[filter] duration-300 group-hover:drop-shadow-[0_0_24px_rgba(42,143,216,0.4)]">
                   {staff.placeholder ? (
                     <div
                       className="team-placeholder"

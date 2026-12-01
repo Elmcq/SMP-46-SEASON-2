@@ -27,7 +27,7 @@ export function ApplicationSchedule({ initialNow }: { initialNow: number }) {
 
   return (
     <div
-      className="mx-auto w-full max-w-3xl text-center text-white [filter:drop-shadow(0_2px_8px_rgba(0,0,0,0.85))]"
+      className="mx-auto w-full max-w-3xl text-center text-[#e0f7ff] [filter:drop-shadow(0_2px_8px_rgba(10,26,74,0.85))]"
       aria-live="polite"
     >
       {status !== "closed" && (
@@ -43,14 +43,14 @@ export function ApplicationSchedule({ initialNow }: { initialNow: number }) {
                   <p className="w-full whitespace-nowrap font-pixel text-[clamp(1.25rem,7vw,3.75rem)] tabular-nums leading-none">
                     {String(value).padStart(2, "0")}
                   </p>
-                  <p className="mt-3 whitespace-nowrap text-center font-pixel text-xs uppercase tracking-normal text-white/90 sm:tracking-widest">
+                  <p className="mt-3 whitespace-nowrap text-center font-pixel text-xs uppercase tracking-normal text-[#e0f7ff]/90 sm:tracking-widest">
                     {unit}
                   </p>
                 </div>
                 {index < 3 && (
                   <span
                     aria-hidden="true"
-                    className="font-pixel text-[clamp(0.625rem,4vw,3.75rem)] leading-none text-white/65"
+                    className="font-pixel text-[clamp(0.625rem,4vw,3.75rem)] leading-none text-[#e0f7ff]/65"
                   >
                     :
                   </span>

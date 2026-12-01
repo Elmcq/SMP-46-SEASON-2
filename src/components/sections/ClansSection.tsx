@@ -1,25 +1,25 @@
-import district12thCard from "@/assets/clan-district-12th.png";
-import mysteriousForceCard from "@/assets/clan-mysterious-force.png";
-import whiteMoonCard from "@/assets/clan-white-moon.png";
+import district12thCard from "@/assets/clan-district-12th.webp";
+import mysteriousForceCard from "@/assets/clan-mysterious-force.webp";
+import whiteMoonCard from "@/assets/clan-white-moon.webp";
 
 const clanCards = [
   {
     name: "White Moon",
     leader: "Azzam",
     image: whiteMoonCard,
-    hoverGlow: "hover:shadow-[0_0_28px_rgba(229,231,235,0.3)]",
+    hoverGlow: "hover:shadow-[0_0_28px_rgba(42,143,216,0.32)]",
   },
   {
     name: "Mysterious Force",
     leader: "Yoga",
     image: mysteriousForceCard,
-    hoverGlow: "hover:shadow-[0_0_30px_rgba(147,51,234,0.36)]",
+    hoverGlow: "hover:shadow-[0_0_30px_rgba(127,212,245,0.3)]",
   },
   {
     name: "District 12th",
     leader: "Altan",
     image: district12thCard,
-    hoverGlow: "hover:shadow-[0_0_28px_rgba(185,28,28,0.34)]",
+    hoverGlow: "hover:shadow-[0_0_28px_rgba(42,143,216,0.36)]",
   },
 ];
 
@@ -41,7 +41,7 @@ export function ClansSection() {
           {clanCards.map((clan) => (
             <figure
               key={clan.name}
-              className={`mx-auto w-full max-w-[420px] overflow-hidden rounded-2xl shadow-lg motion-safe:transition-[transform,box-shadow] motion-safe:duration-300 motion-safe:hover:scale-[1.02] ${clan.hoverGlow}`}
+              className={`mx-auto w-full max-w-[420px] overflow-hidden rounded-2xl border border-border/40 shadow-lg motion-safe:transition-[transform,box-shadow,border-color] motion-safe:duration-300 motion-safe:hover:scale-[1.02] hover:border-accent/70 ${clan.hoverGlow}`}
             >
               <img
                 src={clan.image}

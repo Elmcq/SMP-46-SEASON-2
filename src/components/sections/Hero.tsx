@@ -1,6 +1,6 @@
 import { ApplicationSchedule } from "@/components/ApplicationSchedule";
 import { LockKeyhole } from "lucide-react";
-import headerLogo from "@/assets/Headerlogo.png";
+import headerLogo from "@/assets/Headerlogo.webp";
 import { applicationConfig } from "@/config/applications";
 import { useApplicationStatus, usePlayWhileVisible } from "@/components/sections/hooks";
 import { mediaConfig } from "@/config/media";
@@ -48,9 +48,11 @@ export function Hero({ initialNow }: { initialNow: number }) {
           preload="metadata"
           className="absolute inset-0 w-full h-full object-cover opacity-60"
         >
-          <source src={mediaConfig.heroVideo} type="video/mp4" />
+          <source src={mediaConfig.heroVideoWebm} type="video/webm" />
+          <source src={mediaConfig.heroVideoMp4} type="video/mp4" />
         </video>
-        <div className="absolute inset-0 bg-hero-overlay" />
+        <div className="absolute inset-0 bg-background/20" />
+        <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-background via-background/30 to-transparent" />
         {projectConfig.showAmbientParticles &&
           particles.map((p) => (
             <div
@@ -76,7 +78,7 @@ export function Hero({ initialNow }: { initialNow: number }) {
             width={1992}
             height={1254}
             fetchPriority="high"
-            className="w-full h-auto object-contain drop-shadow-[0_0_30px_rgba(96,165,250,0.25)]"
+            className="w-full h-auto object-contain drop-shadow-[0_0_30px_rgba(42,143,216,0.3)]"
           />
         </div>
 
@@ -95,7 +97,7 @@ export function Hero({ initialNow }: { initialNow: number }) {
               href={applicationConfig.googleFormUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-12 min-w-[200px] items-center justify-center rounded-xl bg-gradient-to-r from-cyan-400 to-blue-500 px-7 py-3 text-xs font-bold uppercase tracking-widest text-slate-950 shadow-[0_0_25px_rgba(59,130,246,0.5)] motion-safe:transition-[transform,box-shadow] motion-safe:duration-200 motion-safe:hover:-translate-y-0.5 motion-safe:hover:shadow-[0_0_35px_rgba(59,130,246,0.72)] sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-200"
+              className="inline-flex min-h-12 min-w-[200px] items-center justify-center rounded-xl bg-primary px-7 py-3 text-xs font-bold uppercase tracking-widest text-primary-foreground shadow-[0_0_25px_rgba(42,143,216,0.45)] motion-safe:transition-[transform,background-color,color,box-shadow] motion-safe:duration-200 motion-safe:hover:-translate-y-0.5 hover:bg-accent hover:text-accent-foreground motion-safe:hover:shadow-[0_0_35px_rgba(127,212,245,0.45)] sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               {applyLabel}
             </a>
@@ -104,7 +106,7 @@ export function Hero({ initialNow }: { initialNow: number }) {
               type="button"
               disabled
               aria-label={applyLabel}
-              className="inline-flex min-h-12 min-w-[200px] cursor-not-allowed items-center justify-center gap-2 rounded-xl border border-blue-300/45 bg-slate-950/20 px-7 py-3 text-xs font-bold uppercase tracking-widest text-blue-50 shadow-[inset_0_0_18px_rgba(37,99,235,0.2),0_0_18px_rgba(37,99,235,0.22)] backdrop-blur-sm sm:text-sm"
+              className="inline-flex min-h-12 min-w-[200px] cursor-not-allowed items-center justify-center gap-2 rounded-xl border border-accent/40 bg-background/30 px-7 py-3 text-xs font-bold uppercase tracking-widest text-primary shadow-[inset_0_0_18px_rgba(42,143,216,0.18),0_0_18px_rgba(42,143,216,0.2)] backdrop-blur-sm sm:text-sm"
             >
               <LockKeyhole aria-hidden="true" className="size-4" />
               {applyLabel}

@@ -26,7 +26,7 @@ export function AboutSection() {
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="bg-background/50 border border-border/50 p-6 pixel-border hover:bg-secondary/40 transition-colors group"
+              className="bg-card/70 border border-border/50 p-6 pixel-border transition-[background-color,border-color,box-shadow] duration-300 group hover:border-accent/60 hover:bg-secondary/40 hover:shadow-[0_0_28px_rgba(42,143,216,0.18)]"
             >
               <feature.icon className="w-10 h-10 text-primary mb-4 group-hover:scale-110 transition-transform" />
               <h3 className="font-pixel text-sm text-foreground mb-3">{feature.title}</h3>
