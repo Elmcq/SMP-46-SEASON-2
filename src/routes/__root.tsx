@@ -67,7 +67,7 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "PROJECT SMP 46 – Minecraft Community for SMPN 46 Surabaya Students" },
+      { title: "SMPN 46 Project Minecraft - PROJECT SMP 46 Surabaya" },
       {
         name: "description",
         content:
@@ -154,6 +154,7 @@ function RootShell({ children }: { children: React.ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        <meta name="wot-verification" content="111bb98789d44a4e558f" />
       </head>
       <body>
         {children}
